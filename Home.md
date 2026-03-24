@@ -1,7 +1,3 @@
-Welcome to the Reynard Browser wiki!
-
-## What's Reynard Browser?
-
 Reynard is an experimental web browser for iOS 14 and later that uses the Gecko engine, the same engine that powers Mozilla Firefox, as an alternative to Apple's WebKit.
 
 Historically, all web browsers on iOS, including third‑party ones, have been required to use the WebKit engine bundled with the operating system. If you do not update your device, or your device is stuck on an older iOS version, you are also stuck with an outdated browser engine. As a result, newer websites that require features from a more recent browser engine may not work correctly.
