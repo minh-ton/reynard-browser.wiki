@@ -14,7 +14,7 @@ Reynard Browser supports all devices running iOS or iPadOS 14 and later. However
 
 ## Installation
 
-It is important that you read the installation guide carefully before downloading and installing the browser. So click [here](https://github.com/minh-ton/reynard-browser/wiki/Installation) to visit the guide.
+It is important that you read the installation guide carefully before downloading and installing the browser. So click [here](https://github.com/minh-ton/reynard-browser/wiki/Installation) to visit the **Installation** page.
 
 ## Important Notice 
 
