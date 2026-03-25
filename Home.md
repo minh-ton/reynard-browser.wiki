@@ -10,12 +10,12 @@ Reynard Browser supports all devices running iOS or iPadOS 14 and later. However
 
 ## Installation
 
-It is important that you read the installation guide carefully before downloading and installing the browser. So click [here](https://github.com/minh-ton/reynard-browser/wiki/Installation) to visit the **Installation** page.
+It is important that you read the installation guide carefully before downloading and installing the browser. So click [here](https://github.com/minh-ton/reynard-browser/wiki/1.-Installation) to visit the **Installation** page.
 
 ## Important Notice 
 
-Please note that this project is still in an extremely early experimental stage. By installing the browser, you should expect significant bugs and many unimplemented features. For the list of issues and unimplemented features, see the [Issues](https://github.com/minh-ton/reynard-browser/wiki/Issues) page of this wiki.
+Please note that this project is still in an extremely early experimental stage. By installing the browser, you should expect significant bugs and many unimplemented features. For the list of issues and unimplemented features, see the [Issues & FAQ](https://github.com/minh-ton/reynard-browser/wiki/3.-Issues-&-FAQ) page of this wiki.
 
-As for bug reports, feel free to open an issue [here](https://github.com/minh-ton/reynard-browser/issues). Before creating one, please make sure that the issue you are experiencing is **not** already listed above, and refer to the [FAQ](https://github.com/minh-ton/reynard-browser/wiki/FAQ) to see if your issue can be resolved. I will be prioritizing reports related to engine stability and website behavior; browser feature requests are lower priority and may or may not be considered for a future release.
+As for bug reports, feel free to open an issue [here](https://github.com/minh-ton/reynard-browser/issues). Before creating one, please make sure that the issue you are experiencing is **not** already listed above. I will be prioritizing reports related to engine stability and website behavior; browser feature requests are lower priority and may or may not be considered for a future release.
 
 Lastly, this is a project I work on in my free time, so any "wen ETA" questions or similar will be ignored.
