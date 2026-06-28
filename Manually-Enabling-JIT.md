@@ -6,7 +6,7 @@ Although Reynard can work without JIT, performance will be noticeably slower and
 
 ## Setting Up
 
-Due to Apple’s restrictions, only Safari is allowed to use JIT by default. To enable JIT in Reynard, we’ll need a few extra steps: a loopback VPN, a pairing file from your computer, and a quick toggle in Reynard’s settings.
+To enable JIT in Reynard, we’ll need a few steps: a loopback VPN, a pairing file from your computer, and a quick toggle in Reynard’s settings.
 
 ### Step 1: Download LocalDevVPN
 
